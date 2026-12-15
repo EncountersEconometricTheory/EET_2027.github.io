@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Encounters in Econometric Theory</title>
+    <title>Encounters in Econometric Theory 2027 · Geneva</title>
+    <meta name="description" content="Encounters in Econometric Theory 2027, University of Geneva, 31 March - 1 April 2027. SNSF-funded workshop with a special focus on unobserved heterogeneity.">
     <style>
         :root {
             --navy: #0f2746;
@@ -56,14 +57,16 @@
 
         .hero {
             position: relative;
-            min-height: 480px;
+            min-height: 520px;
+            padding: 48px 0 96px;
             display: flex;
             align-items: center;
             justify-content: center;
             overflow: hidden;
             background:
-                linear-gradient(120deg, rgba(15, 39, 70, 0.84), rgba(29, 79, 145, 0.58)),
-                url('eet_2026_v3.png') center/cover no-repeat;
+                linear-gradient(120deg, rgba(15, 39, 70, 0.70), rgba(29, 79, 145, 0.30)),
+                url('geneva.jpg') center 45%/cover no-repeat,
+                var(--navy);
         }
 
         .hero::after {
@@ -223,6 +226,7 @@
         }
 
         .info-value {
+            overflow-wrap: anywhere;
             color: var(--navy);
             font-weight: 700;
             font-size: 1.05rem;
@@ -359,6 +363,122 @@
             color: rgba(255,255,255,0.82);
         }
 
+        .hero-focus {
+            margin: 10px auto 0;
+            color: #f8e6bf;
+            font-size: clamp(1rem, 1.8vw, 1.15rem);
+            font-weight: 700;
+            letter-spacing: 0.01em;
+        }
+
+        .hero-pill-cta {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .hero-pill-cta:hover {
+            color: var(--navy);
+            opacity: 0.9;
+        }
+
+        .eyebrow {
+            border: 1px solid rgba(255, 255, 255, 0.35);
+        }
+
+        .geneva-figure {
+            margin: 0 0 16px;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .geneva-figure figcaption {
+            padding: 8px 12px;
+            font-size: 0.8rem;
+            color: var(--muted);
+            background: rgba(255,255,255,0.9);
+        }
+
+        .geneva-figure img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .focus-box {
+            margin-top: 22px;
+            padding: 20px 22px 8px;
+            border-radius: 18px;
+            border-left: 5px solid var(--gold);
+            background: rgba(250, 245, 236, 0.85);
+        }
+
+        .focus-box h3 {
+            margin-top: 0;
+        }
+
+        .focus-list {
+            margin: 0 0 14px;
+            padding-left: 22px;
+        }
+
+        .focus-list li {
+            margin-bottom: 4px;
+            font-size: 1.02rem;
+        }
+
+        .snsf-inline {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px 16px;
+            margin: 6px 0 14px;
+            padding-top: 14px;
+            border-top: 1px solid rgba(200, 169, 107, 0.45);
+        }
+
+        .snsf-inline p {
+            margin: 0;
+        }
+
+        .snsf-badge {
+            padding: 8px 14px;
+            border-radius: 999px;
+            background: var(--navy);
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.85rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        .cfp-box {
+            border-top: 4px solid var(--gold);
+        }
+
+        .cfp-cta {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px 16px;
+            margin: 20px 0;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 22px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, var(--navy), var(--mid-blue));
+            color: #ffffff;
+            font-weight: 700;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .button:hover {
+            color: #ffffff;
+            opacity: 0.92;
+        }
+
         @media (max-width: 700px) {
             .hero {
                 min-height: 420px;
@@ -384,15 +504,18 @@
             }
         }
     </style>
+
 </head>
 <body>
     <header class="hero">
         <div class="hero-card">
+            <span class="eyebrow">SNSF-funded workshop</span>
             <h1>Encounters in Econometric Theory</h1>
-            <p class="hero-subtitle">May 14–15, 2026 · Nuffield College · University of Oxford</p>
+            <p class="hero-subtitle">31 March – 1 April 2027 · GSEM, University of Geneva</p>
+            <p class="hero-focus">Special focus: <em>Unobserved Heterogeneity</em></p>
             <div class="hero-meta">
-                <span class="hero-pill">Nuffield College, University of Oxford</span>
-                <span class="hero-pill">Programme Available</span>
+                <span class="hero-pill">Geneva, Switzerland</span>
+                <a class="hero-pill hero-pill-cta" href="#call-for-papers">Call for Papers · deadline 31 January 2027</a>
             </div>
         </div>
     </header>
@@ -402,20 +525,35 @@
             <section class="highlight-box">
                 <h2>Motivation</h2>
                 <p>The <strong>Encounters in Econometric Theory</strong> workshop aims to bring together <strong>young econometricians</strong> across Europe in a collegial setting to discuss and share current research.</p>
-                <p>Following the success of previous editions at <strong>Nuffield College, Oxford</strong> and the <strong>Paris School of Economics</strong>, we are delighted to return to <strong>Oxford</strong> for the 2026 meeting.</p>
+                <p>Following the success of previous editions at <strong>Nuffield College, Oxford</strong> and the <strong>Paris School of Economics</strong>, we are delighted to hold the 2027 meeting for the first time in <strong>Geneva</strong>, at the <strong>Geneva School of Economics and Management (GSEM), University of Geneva</strong>.</p>
                 <p>Our goal is to create an intimate and stimulating environment for discussion in theoretical econometrics, while encouraging exchange across institutions and research interests.</p>
+
+                <div class="focus-box">
+                    <h3>2027 special focus: Unobserved Heterogeneity</h3>
+                    <p>This edition places a special emphasis on <strong>econometric theory related to unobserved heterogeneity</strong>.</p>
+                    <p>Submissions from <strong>all subfields of econometric theory</strong> remain very welcome.</p>
+                    <div class="snsf-inline">
+                        <span class="snsf-badge">SNSF-funded workshop</span>
+                        <p>This workshop is supported by the <a href="https://www.snf.ch/en" target="_blank" rel="noopener"><strong>Swiss National Science Foundation (SNSF)</strong></a>.</p>
+                    </div>
+                </div>
             </section>
+
 
             <section>
                 <h2>Conference Details</h2>
                 <div class="info-grid">
                     <div class="info-card">
                         <span class="info-label">Date</span>
-                        <div class="info-value">14–15 May 2026</div>
+                        <div class="info-value">31 March – 1 April 2027</div>
                     </div>
                     <div class="info-card">
                         <span class="info-label">Venue</span>
-                        <div class="info-value">Nuffield College, Oxford</div>
+                        <div class="info-value">Geneva School of Economics and Management (GSEM), University of Geneva</div>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-label">Submission deadline</span>
+                        <div class="info-value">31 January 2027</div>
                     </div>
                     <div class="info-card">
                         <span class="info-label">Contact</span>
@@ -424,132 +562,51 @@
                 </div>
             </section>
 
+            <section id="call-for-papers" class="cfp-box">
+                <h2>Call for Papers</h2>
+                <p>We invite submissions for the 2027 edition of the Encounters in Econometric Theory workshop, which will take place at the <strong>Geneva School of Economics and Management (GSEM), University of Geneva, on 31 March – 1 April 2027</strong>.</p>
+                <p>This year's edition has a <strong>special focus on unobserved heterogeneity</strong>, but we encourage submissions of papers from <strong>all subfields of econometrics</strong> with a significant “theory” component. Presenters should have completed their PhD <strong>less than 7 years ago</strong>.</p>
+                <p class="cfp-cta"><a class="button" href="https://forms.office.com/r/W307WM86gv" target="_blank" rel="noopener">Submit your paper</a> <span>before <strong>31 January 2027</strong></span></p>
+                <p>We will notify you of the outcome shortly after the deadline so that you have sufficient time to plan your trip.</p>
+                <p>The workshop will start in the late morning of <strong>Wednesday 31 March</strong> and end in the late afternoon of <strong>Thursday 1 April</strong>. Coffee breaks, lunches and the workshop dinner (31 March) will be provided, but we kindly ask presenters to cover their own transportation and accommodation costs.</p>
+            </section>
+
             <section>
                 <h2>Speakers</h2>
                 <h3>Keynote Speakers</h3>
                 <div class="speaker-grid">
                     <article class="speaker-card keynote">
                         <div class="speaker-role">Keynote Speaker</div>
-                        <p class="speaker-name"><a href="https://www.homepages.ucl.ac.uk/~uctpand/">Áureo de Paula</a></p>
-                        <p class="speaker-affiliation">University College London</p>
+                        <p class="speaker-name"><a href="https://sites.google.com/site/ajuodisresearch/" target="_blank" rel="noopener">Artūras Juodis</a></p>
+                        <p class="speaker-affiliation">University of Amsterdam</p>
                     </article>
                     <article class="speaker-card keynote">
                         <div class="speaker-role">Keynote Speaker</div>
-                        <p class="speaker-name"><a href="https://maxkasy.github.io/home/">Maximilian Kasy</a></p>
-                        <p class="speaker-affiliation">University of Oxford</p>
+                        <p class="speaker-name"><a href="https://www.vwl.uni-mannheim.de/en/rothe/" target="_blank" rel="noopener">Christoph Rothe</a></p>
+                        <p class="speaker-affiliation">University of Mannheim</p>
                     </article>
                     <article class="speaker-card keynote">
                         <div class="speaker-role">Keynote Speaker</div>
-                        <p class="speaker-name"><a href="https://dwilhelm.userweb.mwn.de/">Daniel Wilhelm</a></p>
-                        <p class="speaker-affiliation">LMU Munich</p>
+                        <p class="speaker-name"><a href="https://tetenov.com/" target="_blank" rel="noopener">Aleksey Tetenov</a></p>
+                        <p class="speaker-affiliation">University of Geneva</p>
                     </article>
                 </div>
 
                 <h3>Speakers</h3>
-                <div class="speaker-grid">
-                    <article class="speaker-card regular"><p class="speaker-name"><a href="https://argafacu.github.io">Facundo Argañaraz</a></p><p class="speaker-affiliation">Sciences Po</p></article>
-                    <article class="speaker-card regular"><p class="speaker-name"><a href="https://sites.google.com/view/jad-beyhum/home">Jad Beyhum</a></p><p class="speaker-affiliation">KU Leuven</p></article>
-                    <article class="speaker-card regular"><p class="speaker-name"><a href="https://bendeaner.wordpress.com/">Ben Deaner</a></p><p class="speaker-affiliation">University College London</p></article>
-                    <article class="speaker-card regular"><p class="speaker-name"><a href="https://sites.google.com/view/gonzalez-casasus/">Oriol González-Casasús</a></p><p class="speaker-affiliation">Universitat Pompeu Fabra</p></article>
-                    <article class="speaker-card regular"><p class="speaker-name"><a href="https://www.yookyungjuliakoh.com/">Julia Koh</a></p><p class="speaker-affiliation">Tilburg University</p></article>
-                    <article class="speaker-card regular"><p class="speaker-name"><a href="https://kamilanowakowicz.com/">Kamila Nowakowicz</a></p><p class="speaker-affiliation">University of Surrey</p></article>
-                    <article class="speaker-card regular"><p class="speaker-name"><a href="https://martinapons.github.io/">Martina Pons</a></p><p class="speaker-affiliation">University of Zurich</p></article>
-                    <article class="speaker-card regular"><p class="speaker-name"><a href="https://arxiv.org/abs/2403.17127">Rosnel Sessinou</a></p><p class="speaker-affiliation">University of Surrey</p></article>
-                    <article class="speaker-card regular"><p class="speaker-name"><a href="https://sancibrian-v.github.io/">Victor Sancibrian</a></p><p class="speaker-affiliation">Bocconi University</p></article>
-                    <article class="speaker-card regular"><p class="speaker-name"><a href="https://vincent-starck.github.io/">Vincent Starck</a></p><p class="speaker-affiliation">LMU Munich</p></article>
-                    <article class="speaker-card regular"><p class="speaker-name"><a href="https://sites.google.com/view/xiaolin-sun/home">Xiaolin Sun</a></p><p class="speaker-affiliation">University of Manchester</p></article>
-                    <article class="speaker-card regular"><p class="speaker-name"><a href="https://www.azeleneev.com/">Andrei Zeleneev</a></p><p class="speaker-affiliation">University College London</p></article>
-                    <article class="speaker-card regular"><p class="speaker-name"><a href="https://sites.google.com/view/mengshan-xu">Mengshan Xu</a></p><p class="speaker-affiliation">University of Mannheim</p></article>
-                    <article class="speaker-card regular"><p class="speaker-name"><a href="https://sites.google.com/view/linazhang/home">Lina Zhang</a></p><p class="speaker-affiliation">University of Amsterdam</p></article>
-                </div>
+                <p class="participant-note">Speakers will be announced after the call for papers closes.</p>
             </section>
 
             <section>
                 <h2>Programme</h2>
-                <p><a href="programme_v2.pdf" target="_blank" rel="noopener"><strong>Download the full programme (PDF)</strong></a></p>
-                <div class="program-columns bottom-grid">
-                    <div class="program-day">
-                        <h3>Thursday, 14 May</h3>
-                        <table class="program-table">
-                            <tr><th>Time</th><th>Session</th></tr>
-                            <tr><td>09:00 - 09:30</td><td>Welcome</td></tr>
-                            <tr><td>09:30 - 11:00</td><td>Andrei Zeleneev, Facundo Argañaraz, Ben Deaner</td></tr>
-                            <tr><td>11:00 - 11:30</td><td>Coffee break</td></tr>
-                            <tr><td>11:30 - 12:30</td><td>Keynote: Áureo de Paula</td></tr>
-                            <tr><td>12:30 - 14:00</td><td>Lunch</td></tr>
-                            <tr><td>14:00 - 15:00</td><td>Jad Beyhum, Víctor Sancibrián</td></tr>
-                            <tr><td>15:00 - 15:30</td><td>Coffee break</td></tr>
-                            <tr><td>15:30 - 16:30</td><td>Keynote: Daniel Wilhelm</td></tr>
-                            <tr><td>16:30 - 17:00</td><td>Coffee break</td></tr>
-                            <tr><td>17:00 - 18:00</td><td>Martina Pons, Julia Koh</td></tr>
-                            <tr><td>18:45 - 19:15</td><td>Pre-dinner drinks</td></tr>
-                            <tr><td>19:15</td><td>Dinner</td></tr>
-                        </table>
-                    </div>
-                    <div class="program-day">
-                        <h3>Friday, 15 May</h3>
-                        <table class="program-table">
-                            <tr><th>Time</th><th>Session</th></tr>
-                            <tr><td>09:30 - 11:00</td><td>Xiaolin Sun, Mengshan Xu, Lina Zhang</td></tr>
-                            <tr><td>11:00 - 11:30</td><td>Coffee break</td></tr>
-                            <tr><td>11:30 - 12:30</td><td>Keynote: Max Kasy</td></tr>
-                            <tr><td>12:30 - 14:00</td><td>Lunch</td></tr>
-                            <tr><td>14:00 - 15:00</td><td>Vincent Starck, Kamila Nowakowicz</td></tr>
-                            <tr><td>15:00 - 15:30</td><td>Coffee break</td></tr>
-                            <tr><td>15:30 - 16:30</td><td>Oriol González-Casasús, Rosnel Sessinou</td></tr>
-                            <tr><td>16:30</td><td>Departure</td></tr>
-                        </table>
-                    </div>
-                </div>
+                <p>The detailed programme will be posted here in due course. The workshop will run from the late morning of Wednesday 31 March to the late afternoon of Thursday 1 April 2027, with a workshop dinner on the evening of 31 March.</p>
             </section>
 
             <div class="bottom-grid">
                 <section class="mini-card">
-                    <h2>List of Participants</h2>
-                    <ul class="organizer-list">
-                        <li>Facundo Argañaraz (Sciences Po)</li>
-                        <li>Jad Beyhum (KU Leuven)</li>
-                        <li>Callan Brown (University of Oxford)</li>
-                        <li>Gregory Cuff (University of Oxford)</li>
-                        <li>Ben Deaner (University College London)</li>
-                        <li>Rishabh Deb (University of Oxford)</li>
-                        <li>Áureo de Paula (University College London)</li>
-                        <li>Frank DiTraglia (University of Oxford)</li>
-                        <li>Christophe Gaillac (University of Geneva)</li>
-                        <li>Oriol González-Casasús (Barcelona School of Economics)</li>
-                        <li>Ayden Higgins (University of Exeter)</li>
-                        <li>Jesse Hoekstra (University of Oxford)</li>
-                        <li>Xiyu Jiao (University of Gothenburg)</li>
-                        <li>Arturas Juodis (University of Amsterdam)</li>
-                        <li>Maximilian Kasy (University of Oxford)</li>
-                        <li>Julia Koh (Tilburg University)</li>
-                        <li>Jonas Kurle (University of Oxford)</li>
-                        <li>Carlos Lamarche (University of Kentucky)</li>
-                        <li>Elia Lapenta (University of Exeter)</li>
-                        <li>Julia Manso (University of Oxford)</li>
-                        <li>Joseph Marshall (University of Oxford)</li>
-                        <li>Mohamed Karim Merabtine (Queen Mary University of London)</li>
-                        <li>Martin Mugnier (Paris School of Economics)</li>
-                        <li>Claudia Noack (University of Bonn)</li>
-                        <li>Bent Nielsen (University of Oxford)</li>
-                        <li>Kamila Nowakowicz (University of Surrey)</li>
-                        <li>Cavit Pakel (University of Oxford)</li>
-                        <li>Martina Pons (University of Zurich)</li>
-                        <li>Víctor Sancibrián (Bocconi University)</li>
-                        <li>Jan Scherer (University of Bonn)</li>
-                        <li>Rosnel Sessinou (University of Surrey)</li>
-                        <li>Myungkou Shin (University of Surrey)</li>
-                        <li>Amrei Stammann (University of Bayreuth)</li>
-                        <li>Vincent Starck (LMU Munich)</li>
-                        <li>Xiaolin Sun (The University of Manchester)</li>
-                        <li>Liyang Sun (University College London and CEMFI)</li>
-                        <li>Martin Weidner (University of Oxford)</li>
-                        <li>Daniel Wilhelm (LMU Munich)</li>
-                        <li>Mengshan Xu (University of Mannheim)</li>
-                        <li>Yang Xu (University of Oxford)</li>
-                        <li>Lina Zhang (University of Amsterdam)</li>
-                        <li>Andrei Zeleneev (University College London)</li>
-                    </ul>
+                    <h2>Venue</h2>
+                    <figure class="geneva-figure"><img src="geneva.jpg" alt="Aerial view of Geneva and the Jet d'Eau on Lake Geneva" loading="lazy"></figure>
+                    <p><strong>Geneva School of Economics and Management (GSEM)</strong><br>University of Geneva<br>Geneva, Switzerland</p>
+                    <p>Geneva is easily reached by train from across Europe and through Geneva International Airport, about 15 minutes by train from the city centre.</p>
                 </section>
 
                 <section class="mini-card">
@@ -565,10 +622,20 @@
                 </section>
             </div>
 
+            <section class="mini-card">
+                <h2>Previous Editions</h2>
+                <ul class="organizer-list">
+                    <li><a href="https://encounterseconometrictheory.github.io/EET_2026.github.io/">EET 2026</a>, Nuffield College, University of Oxford</li>
+                    <li><a href="https://encounterseconometrictheory.github.io/EET_2025.github.io/">EET 2025</a>, Paris School of Economics</li>
+                    <li>EET 2022–2024, Nuffield College, University of Oxford</li>
+                </ul>
+            </section>
+
             <section class="contact-box">
                 <h2>Contact Information</h2>
                 <p>For inquiries, please contact <a href="mailto:EncMetricTheory@outlook.com">EncMetricTheory@outlook.com</a>.</p>
-                <p class="footer-note">&copy; 2026 Encounters in Econometric Theory. All rights reserved.</p>
+                <p>This SNSF-funded workshop is supported by the Swiss National Science Foundation.</p>
+                <p class="footer-note">&copy; 2027 Encounters in Econometric Theory. All rights reserved.</p>
             </section>
         </main>
     </div>
